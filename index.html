@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parallax Website</title>
+    <link rel="stylesheet" href="./style.css">
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+          <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Mozilla+Headline:wght@200..700&family=Noto+Sans+JP:wght@100..900&family=Playwrite+AU+QLD:wght@100..400&family=Playwrite+PL:wght@100..400&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Animation CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+    <div id="container">
+
+        <!-- Navbar -->
+        <nav>
+            <div>
+                <img class="logo" src="./Images/Logo.png" alt="No Images">
+            </div>
+            <div>
+                <ul>
+                    <li class="list"><a class="link" href="#home">Home</a></li>
+                    <li class="list"><a class="link" href="#about">About Us</a></li>
+                    <li class="list"><a class="link" href="#package">Package</a></li>
+                    <li class="list"><a class="link" href="#contact">Contacts</a></li>
+
+                </ul>
+            </div>
+        </nav>
+        <!-- Parallax -->
+        <section class="parallax">
+            
+            <img src="./Images/bgimg.jpg" id="layer1">
+            <h2 id="text">Travel all over India with us</h2>
+        </section>
+        <!-- About Us -->
+        <section id="about">
+            <div class="sectionHead">
+                <h2 class="mainHead">About Us</h2>
+                <span class="subHead">Travelling with you since 2018</span>
+            </div>
+            <div class="aboutbody">
+                <div class="aboutContent">
+                    <p>Tripiko Travelling agency is one of the leading travel agencies in India; Headquarterd in Thrissur, Kerala. Our expert guides provides you the best travelling experience a person can have. We provide you with a local guide any where you go. We take extra care about the comfort and safety of our customers.We provides best service in lesser cost. We value your money so much, so we go the extra miles to give you the best experience</p>
+                    <div class="information">
+                        <div class="iforbox">
+                            <i class="fa-solid fa-user"></i>
+                            <span>Shalik Y S</span>
+                        </div>
+                        <div class="iforbox">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>9747524267</span>
+                        </div>
+                        <div class="iforbox">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>tripikoalloverindia@gmail.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Packages -->
+        <section id="package">
+             <div class="sectionHead">
+                <h2 class="mainHead">
+                    Places to Visit</h2>
+            </div>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card" style="width: 20rem;">
+                        <img width="100%" class="img-fluid" src="./Images/kerala.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Kerala</h5>
+                            <p class="card-text">=> 15,000 Rs per Person</p>
+                            <p class="card-text">=> 6 Days & 5 Nights</p>
+                            <a href="#" class="btn mt-1">See More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card" style="width: 20rem;">
+                        <img width="100%" class="img-fluid" src="./Images/Goa.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Goa</h5>
+                            <p class="card-text">=> 4500 Rs Per Person</p>
+                            <p class="card-text">=> 3 Days & 2 Nights</p>
+                            <a href="#" class="btn mt-1">See More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card" style="width: 20rem;">
+                        <img width="100%" class="img-fluid" src="./Images/meghalaya.png" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Meghalaya</h5>
+                            <p class="card-text">=> 25,000 Rs Per Person</p>
+                            <p class="card-text">=> 7 Days & 6 Nights</p>
+                            <a href="#" class="btn mt-1">See More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card" style="width: 20rem;">
+                        <img width="100%" class="img-fluid" src="./Images/Delhi.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Delhi</h5>
+                            <p class="card-text">=>20,000 Rs Per Person</p>
+                            <p class="card-text">=> 6 Days & 5 Nights</p>
+                            <a href="#" class="btn mt-1">See More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card" style="width: 20rem;">
+                        <img width="100%" class="img-fluid" src="./Images/manali.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Kulu & Manali</h5>
+                            <p class="card-text">=> 30,000 Rs Per Person</p>
+                            <p class="card-text">=> 10 Days & 9 Nights</p>
+                            <a href="#" class="btn mt-1">See More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card" style="width: 20rem;">
+                        <img width="100%" class="img-fluid" src="./Images/rajasthan.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Rajasthan</h5>
+                            <p class="card-text">=> 15,000 Rs Per Person</p>
+                            <p class="card-text">=> 6 Days & 5 Nights</p>
+                            <a href="#" class="btn mt-1">See More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card" style="width: 20rem;">
+                        <img width="100%" class="img-fluid" src="./Images/ladakh.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Ladakh</h5>
+                            <p class="card-text">=> 30,000 Rs Per Person</p>
+                            <p class="card-text">=> 7 Days & 6 Nights</p>
+                            <a href="#" class="btn mt-1">See More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card" style="width: 20rem;">
+                        <img width="100%" class="img-fluid" src="./Images/tawang.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Tawang</h5>
+                            <p class="card-text">=> 15,000 Rs Per Person</p>
+                            <p class="card-text">=> 6 Days & 5 Nights</p>
+                            <a href="#" class="btn mt-1">See More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card" style="width: 20rem;">
+                        <img width="100%" class="img-fluid" src="./Images/darjeeling.jpg" class="card-img-top"
+                            alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Darjeeling</h5>
+                            <p class="card-text">=> 35,000 Rs Per Person</p>
+                            <p class="card-text">=> 10 Days & 9 Nights</p>
+                            <a href="#" class="btn mt-1">See More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+         <!-- Contacts -->
+        <section id="contact">
+            <div class="sectionHead">
+                <h2 class="mainHead">
+                    Contacts</h2>
+            </div>
+            <div class="iconCollection">
+                <!-- Instagram -->
+                  <div class="icon">
+                    <a href="#"><i class="fa-brands fa-instagram brand"></i></a>
+                </div>
+                <!-- Watsapp -->
+                <div class="icon">
+                    <a href="#"><i class="fa-brands fa-whatsapp brand"></i></a>
+                </div>
+                <!-- Twitter -->
+                <div class="icon">
+                    <a href="#"><i class="fa-brands fa-x-twitter brand"></i></a>
+                </div>
+            </div>
+        </section>
+        <!-- Footer -->
+        <footer>
+            <p id="copyright">&copy; Tripiko Official Website - July 2025, &reg; All Rights Reserved</p>
+        </footer>
+    </div>
+</body>
+<!-- Bootstrap Script -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+
+</html>
